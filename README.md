@@ -2,6 +2,8 @@
 
 Aplikasi Gantt chart frontend-native yang dibangun dengan **Next.js (App Router)**, **React**, **TypeScript**, dan **Tailwind CSS v4**, lalu diekspor sebagai situs statis (`output: "export"`). Tidak ada backend: seluruh data proyek hidup di browser.
 
+![Tampilan dashboard Alur](./src/foto-ui/dashboard.png)
+
 ## Fitur
 
 - **Linimasa interaktif** — 12 tugas contoh dalam 4 fase (Riset, Desain, Teknologi, Peluncuran) dengan bilah tugas, milestone, penanda hari ini, dan sorotan akhir pekan.
